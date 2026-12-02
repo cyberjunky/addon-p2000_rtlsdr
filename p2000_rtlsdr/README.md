@@ -90,11 +90,11 @@ p2000_global_filters:
   ignore_capcode: 123456789,987654321
 p2000_sensors:
   - id: 2001
-    name: P2000 Dordrecht e.o
+    name: P2000 Netherlands
     icon: mdi:ambulance
     zone_radius: 10
-    zone_latitude: 51.8133
-    zone_longitude: 4.6685
+    zone_latitude: 52.1326
+    zone_longitude: 5.2913
   - id: 2002
     name: P2000 GRIP meldingen
     icon: mdi:magnify
